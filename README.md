@@ -66,16 +66,17 @@
 更多：[八大区域用途与选择指南](https://nbid666.com/blog/apple-id-region-guide?utm_source=github&utm_medium=repo&utm_campaign=kr-region) · [苹果 ID 购买指南](https://nbid666.com/blog/apple-id-buy-guide-2026?utm_source=github&utm_medium=repo&utm_campaign=kr-region)
 
 <!-- AUTO-REFRESH:START -->
-## 最新动态（2026-12-10）
+## 最新动态（2026-12-11）
 
 - 当前价格：韩国区独享老号 **¥10.90**，有库存
-- 库存：229 件（自动发货）
-- 今日提示：韩区号主要用于韩服游戏和韩国区应用；免费应用不需要韩国支付方式。
+- 库存：306 件（自动发货）
+- 今日提示：登录后先确认 App Store 地区是韩国。
 <!-- AUTO-REFRESH:END -->
 
 <!-- UPDATE-LOG:START -->
 ## 更新记录
 
+- 2026-12-11：更新价格/库存快照，并追加一条使用提示。
 - 2026-12-10：更新价格/库存快照，并追加一条使用提示。
 - 2026-12-09：更新价格/库存快照，并追加一条使用提示。
 - 2026-12-08：更新价格/库存快照，并追加一条使用提示。
