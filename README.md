@@ -3,16 +3,16 @@
 <p align="center"><b>👇 三个按钮，点哪个进哪个</b></p>
 
 <p align="center">
-  <a href="https://nbid666.com/products/upstream-1-17-1787508494730?utm_source=github&utm_medium=repo&utm_campaign=kr-region"><img src="assets/kr_buy.png" alt="韩区 Apple ID ¥10.9 立即购买" height="64"></a>
+  <a href="https://gg.tangping.icu/products/upstream-1-17-1787508494730?utm_source=github&utm_medium=repo&utm_campaign=kr-region"><img src="assets/kr_buy.png" alt="韩区 Apple ID ¥10.9 立即购买" height="64"></a>
   <br><br>
-  <a href="https://nbid666.com/products?utm_source=github&utm_medium=repo&utm_campaign=kr-region"><img src="assets/kr_all.png" alt="韩国区全部商品" height="64"></a>
+  <a href="https://gg.tangping.icu/products?utm_source=github&utm_medium=repo&utm_campaign=kr-region"><img src="assets/kr_all.png" alt="韩国区全部商品" height="64"></a>
   <br><br>
-  <a href="https://nbid666.com/blog/apple-id-region-guide?utm_source=github&utm_medium=repo&utm_campaign=kr-region"><img src="assets/kr_guide.png" alt="韩区使用教程" height="64"></a>
+  <a href="https://gg.tangping.icu/blog/apple-id-region-guide?utm_source=github&utm_medium=repo&utm_campaign=kr-region"><img src="assets/kr_guide.png" alt="韩区使用教程" height="64"></a>
 </p>
 
 <p align="center"><b>① 韩区账号</b> ¥10.9 自动发货 ｜ <b>② 全部商品</b> 实时价格 ｜ <b>③ 使用教程</b> 验号步骤</p>
 
-<p align="center">按钮点不开？直接点文字：<a href="https://nbid666.com/products/upstream-1-17-1787508494730?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=kr-region">韩区商品</a> · <a href="https://nbid666.com/products?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=kr-region">全部商品</a> · <a href="https://nbid666.com/blog/apple-id-region-guide?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=kr-region">使用教程</a></p>
+<p align="center">按钮点不开？直接点文字：<a href="https://gg.tangping.icu/products/upstream-1-17-1787508494730?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=kr-region">韩区商品</a> · <a href="https://gg.tangping.icu/products?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=kr-region">全部商品</a> · <a href="https://gg.tangping.icu/blog/apple-id-region-guide?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=kr-region">使用教程</a></p>
 
 > 2026-12-04 更新｜韩区账号需求主要来自韩服游戏和韩国本地应用，这篇把常见问题讲清楚。
 
@@ -36,7 +36,7 @@
 
 韩区独享老号 **¥10.9**，04–20 年老号，带密保可改密，自动发货。
 
-实时价格：[韩国区 Apple ID 商品页](https://nbid666.com/products/upstream-1-17-1787508494730?utm_source=github&utm_medium=repo&utm_campaign=kr-region)
+实时价格：[韩国区 Apple ID 商品页](https://gg.tangping.icu/products/upstream-1-17-1787508494730?utm_source=github&utm_medium=repo&utm_campaign=kr-region)
 
 ## 四、拿到号怎么验
 
@@ -63,7 +63,7 @@
 
 ---
 
-更多：[八大区域用途与选择指南](https://nbid666.com/blog/apple-id-region-guide?utm_source=github&utm_medium=repo&utm_campaign=kr-region) · [苹果 ID 购买指南](https://nbid666.com/blog/apple-id-buy-guide-2026?utm_source=github&utm_medium=repo&utm_campaign=kr-region)
+更多：[八大区域用途与选择指南](https://gg.tangping.icu/blog/apple-id-region-guide?utm_source=github&utm_medium=repo&utm_campaign=kr-region) · [苹果 ID 购买指南](https://gg.tangping.icu/blog/apple-id-buy-guide-2026?utm_source=github&utm_medium=repo&utm_campaign=kr-region)
 
 <!-- AUTO-REFRESH:START -->
 ## 最新动态（2026-12-21）
